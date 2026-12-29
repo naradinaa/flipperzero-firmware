@@ -59,7 +59,7 @@ static void menu_draw_callback(Canvas* canvas, void* _model) {
         canvas_draw_icon_animation(canvas, 4, 47, item->icon);
         canvas_draw_str(canvas, 22, 58, item->label);
         // Frame and scrollbar
-        elements_frame(canvas, 0, 21, 128 - 5, 21);
+        elements_slightly_rounded_frame(canvas, 1, 21, 122, 21);
         elements_scrollbar(canvas, position, items_count);
     } else {
         canvas_draw_str(canvas, 2, 32, "Empty");
